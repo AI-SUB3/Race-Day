@@ -1,16 +1,15 @@
-{"v":1,"updatedAt":"2026-12-16T09:14:44.849Z",
+{"v":1,"updatedAt":"2026-12-17T01:29:00.073Z",
 "sources":[
 {"id":"irunner","name":"運動筆記","url":"https://irunner.biji.co/list","ok":true,"count":29,"error":null,"stale":false},
 {"id":"ctrun","name":"全統運動報名網","url":"https://www.ctrun.com.tw/","ok":true,"count":16,"error":null,"stale":false},
 {"id":"joinnow","name":"一起報名","url":"https://www.joinnow.com.tw/index.php","ok":true,"count":6,"error":null,"stale":false},
 {"id":"sportsnet","name":"中華民國路跑協會","url":"https://www.sportsnet.org.tw/schedule.php","ok":true,"count":12,"error":null,"stale":false},
-{"id":"runplaza","name":"跑者廣場（全國賽會）","url":"http://www.taipeimarathon.org.tw/contest.aspx","ok":true,"count":133,"error":null,"stale":false},
+{"id":"runplaza","name":"跑者廣場（全國賽會）","url":"http://www.taipeimarathon.org.tw/contest.aspx","ok":true,"count":132,"error":null,"stale":false},
 {"id":"ctau","name":"中華民國超級馬拉松運動協會","url":"https://www.ctau.org.tw/%E8%B3%BD%E4%BA%8B%E8%88%87%E8%A8%93%E7%B7%B4/%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/%E5%9C%8B%E5%85%A7%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/","ok":true,"count":7,"error":null,"stale":false},
 {"id":"jtb","name":"JTBスポーツステーション","url":"https://jtbsports.jp/list.php?orderby=3&accepting=0&keyword=","ok":true,"count":6,"error":null,"stale":false},
 {"id":"mspo","name":"MSPO ENTRY","url":"https://www.mspo.jp/athletic/triathlon","ok":false,"count":17,"error":"讀不到 robots.txt，今天先不抓","stale":true,"since":"2026-11-18"}
 ],
 "races":[
-{"id":"runplaza:2026-12-16-r8j407","name":"最強市民飆5K－新北市5000公尺挑戰賽 十二月場","date":"2026-12-16","dateEnd":null,"month":"2026-12","country":"tw","city":"新北市","region":"north","venue":"新北市板橋區第一運動場","type":"road_running","distances":[5],"cats":["5K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"http://esg.soonest.com/Home/Index","urlKind":"site","source":"runplaza","also":[]},
 {"id":"irunner:/1919bicycle2026","name":"1919 單車公益活動-台北陪騎","date":"2026-12-19","dateEnd":null,"month":"2026-12","country":"tw","city":"臺北市","region":"north","venue":"馬場町紀念公園","type":"cycling","distances":[],"cats":[],"regOpen":"2026-09-07","regClose":"2026-11-15","siteState":"closed","url":"https://irunner.biji.co/1919bicycle2026","urlKind":"register","source":"irunner","also":[]},
 {"id":"runplaza:2026-12-19-1s7b9db","name":"2026 北宜公路超級馬拉松","date":"2026-12-19","dateEnd":null,"month":"2026-12","country":"tw","city":"新北市","region":"north","venue":"新北市新店區新店國小","type":"ultra_marathon","distances":[55,27,8],"cats":["55K","27K","8K"],"regOpen":null,"regClose":"2026-11-18","siteState":"closed","url":"https://www.ctau.org.tw/news/2026-12-19-%e5%8c%97%e5%ae%9c%e5%85%ac%e8%b7%af%e8%b6%85%e7%b4%9a%e9%a6%ac%e6%8b%89%e6%9d%be/","urlKind":"site","source":"runplaza","also":[{"source":"ctau","url":"https://bao-ming.com/eb/content/6993#reg","urlKind":"register"}]},
 {"id":"runplaza:2026-12-19-18kbb5e","name":"2026 歲次丙午年順澤宮第四屆冠軍路跑－順風啟程 • 澤福同行 • 謝平安","date":"2026-12-19","dateEnd":null,"month":"2026-12","country":"tw","city":"彰化縣","region":"central","venue":"彰化縣埔鹽鄉順澤宮","type":"road_running","distances":[42.195,21,10,3.5],"cats":["42.195K","21K","10K","3.5K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"https://lohasnet.tw/ShunzeRun2026/","urlKind":"register","source":"runplaza","also":[]},
