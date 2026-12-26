@@ -1,4 +1,4 @@
-{"v":1,"updatedAt":"2026-12-25T00:22:23.724Z",
+{"v":1,"updatedAt":"2026-12-26T00:13:38.899Z",
 "sources":[
 {"id":"irunner","name":"運動筆記","url":"https://irunner.biji.co/list","ok":true,"count":29,"error":null,"stale":false},
 {"id":"ctrun","name":"全統運動報名網","url":"https://www.ctrun.com.tw/","ok":true,"count":18,"error":null,"stale":false},
@@ -6,7 +6,7 @@
 {"id":"sportsnet","name":"中華民國路跑協會","url":"https://www.sportsnet.org.tw/schedule.php","ok":true,"count":10,"error":null,"stale":false},
 {"id":"runplaza","name":"跑者廣場（全國賽會）","url":"http://www.taipeimarathon.org.tw/contest.aspx","ok":true,"count":129,"error":null,"stale":false},
 {"id":"ctau","name":"中華民國超級馬拉松運動協會","url":"https://www.ctau.org.tw/%E8%B3%BD%E4%BA%8B%E8%88%87%E8%A8%93%E7%B7%B4/%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/%E5%9C%8B%E5%85%A7%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/","ok":true,"count":6,"error":null,"stale":false},
-{"id":"jtb","name":"JTBスポーツステーション","url":"https://jtbsports.jp/list.php?orderby=3&accepting=0&keyword=","ok":true,"count":6,"error":null,"stale":false},
+{"id":"jtb","name":"JTBスポーツステーション","url":"https://jtbsports.jp/list.php?orderby=3&accepting=0&keyword=","ok":true,"count":7,"error":null,"stale":false},
 {"id":"mspo","name":"MSPO ENTRY","url":"https://www.mspo.jp/athletic/triathlon","ok":false,"count":15,"error":"讀不到 robots.txt，今天先不抓","stale":true,"since":"2026-11-18"}
 ],
 "races":[
@@ -69,6 +69,7 @@
 {"id":"irunner:/2027EMBA","name":"2027年臺灣大學EMBA第十五屆校園馬拉松接力賽","date":"2027-02-21","dateEnd":null,"month":"2027-02","country":"tw","city":"臺北市","region":"north","venue":"臺灣大學校總區田徑場及校園舉行","type":"road_running","distances":[],"cats":[],"regOpen":"2026-11-26","regClose":"2027-01-22","siteState":"open","url":"https://irunner.biji.co/2027EMBA","urlKind":"register","source":"irunner","also":[]},
 {"id":"irunner:/2027OkinawaRUN","name":"2027沖繩馬拉松","date":"2027-02-21","dateEnd":null,"month":"2027-02","country":"jp","city":"日本","region":"kyushu-okinawa","venue":"沖繩綜合運動公園","type":"road_running","distances":[],"cats":[],"regOpen":"2026-09-10","regClose":"2026-11-30","siteState":"closed","url":"https://irunner.biji.co/2027OkinawaRUN","urlKind":"register","source":"irunner","also":[]},
 {"id":"sportsnet:2027-3","name":"ASICS RUN 2027 亞瑟士路跑賽","date":"2027-02-21","dateEnd":null,"month":"2027-02","country":"tw","city":"宜蘭縣","region":"north","venue":"宜蘭運動公園","type":"road_running","distances":[21,10],"cats":["21KM","10KM"],"regOpen":null,"regClose":null,"siteState":null,"url":"http://asicsrun.com.tw/","urlKind":"site","source":"sportsnet","also":[{"source":"runplaza","url":"https://asicsrun.com.tw/","urlKind":"site"}]},
+{"id":"jtb:da2np","name":"【情報掲載のみ】近鉄沿線ロゲイニング ゆるくまわろう!!鉄ロゲin王寺町","date":"2027-02-23","dateEnd":null,"month":"2027-02","country":"jp","city":"","region":"","venue":"王寺町","type":"other","distances":[],"cats":[],"regOpen":"2026-12-24","regClose":"2027-02-07","siteState":null,"url":"https://jtbsports.jp/detail/da2np","urlKind":"register","source":"jtb","also":[]},
 {"id":"runplaza:2027-02-24-1ge5avm","name":"最強市民飆5K－新北市5000公尺挑戰賽 二月場","date":"2027-02-24","dateEnd":null,"month":"2027-02","country":"tw","city":"新北市","region":"north","venue":"新北市新莊區田徑場","type":"road_running","distances":[5],"cats":["5K"],"regOpen":"2027-02-15","regClose":"2027-02-21","siteState":null,"url":"https://twrunner.soonnet.org/road_run/index.html","urlKind":"register","source":"runplaza","also":[]},
 {"id":"runplaza:2027-02-27-1vk1ysn","name":"2027 浪漫台三~戀戀大湖草莓文化嘉年華馬拉松","date":"2027-02-27","dateEnd":null,"month":"2027-02","country":"tw","city":"苗栗縣","region":"central","venue":"苗栗縣大湖鄉酒莊對面廣場","type":"road_running","distances":[42.195,21,11,5],"cats":["42.195K","21K","11K","5K"],"regOpen":"2026-10-01","regClose":"2026-12-31","siteState":null,"url":"https://ironman.org.tw/index.php/167","urlKind":"site","source":"runplaza","also":[]},
 {"id":"runplaza:2027-02-27-x97bh5","name":"2027 臺北長跑扶輪社長明賞超馬盃50公里挑戰賽","date":"2027-02-27","dateEnd":null,"month":"2027-02","country":"tw","city":"臺北市","region":"north","venue":"臺北市松山區臺北田徑場","type":"ultra_marathon","distances":[50],"cats":["50K"],"regOpen":"2026-10-15","regClose":"2026-12-31","siteState":null,"url":"https://bao-ming.com/eb/content/7236#34258","urlKind":"register","source":"runplaza","also":[]},
