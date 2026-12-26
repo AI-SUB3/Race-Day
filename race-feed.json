@@ -1,18 +1,15 @@
-{"v":1,"updatedAt":"2026-12-26T00:13:38.899Z",
+{"v":1,"updatedAt":"2026-12-26T23:46:14.211Z",
 "sources":[
 {"id":"irunner","name":"運動筆記","url":"https://irunner.biji.co/list","ok":true,"count":29,"error":null,"stale":false},
 {"id":"ctrun","name":"全統運動報名網","url":"https://www.ctrun.com.tw/","ok":true,"count":18,"error":null,"stale":false},
-{"id":"joinnow","name":"一起報名","url":"https://www.joinnow.com.tw/index.php","ok":true,"count":7,"error":null,"stale":false},
+{"id":"joinnow","name":"一起報名","url":"https://www.joinnow.com.tw/index.php","ok":true,"count":6,"error":null,"stale":false},
 {"id":"sportsnet","name":"中華民國路跑協會","url":"https://www.sportsnet.org.tw/schedule.php","ok":true,"count":10,"error":null,"stale":false},
-{"id":"runplaza","name":"跑者廣場（全國賽會）","url":"http://www.taipeimarathon.org.tw/contest.aspx","ok":true,"count":129,"error":null,"stale":false},
+{"id":"runplaza","name":"跑者廣場（全國賽會）","url":"http://www.taipeimarathon.org.tw/contest.aspx","ok":true,"count":127,"error":null,"stale":false},
 {"id":"ctau","name":"中華民國超級馬拉松運動協會","url":"https://www.ctau.org.tw/%E8%B3%BD%E4%BA%8B%E8%88%87%E8%A8%93%E7%B7%B4/%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/%E5%9C%8B%E5%85%A7%E8%B3%BD%E4%BA%8B%E8%A1%8C%E4%BA%8B%E6%9B%86/","ok":true,"count":6,"error":null,"stale":false},
 {"id":"jtb","name":"JTBスポーツステーション","url":"https://jtbsports.jp/list.php?orderby=3&accepting=0&keyword=","ok":true,"count":7,"error":null,"stale":false},
-{"id":"mspo","name":"MSPO ENTRY","url":"https://www.mspo.jp/athletic/triathlon","ok":false,"count":15,"error":"讀不到 robots.txt，今天先不抓","stale":true,"since":"2026-11-18"}
+{"id":"mspo","name":"MSPO ENTRY","url":"https://www.mspo.jp/athletic/triathlon","ok":false,"count":14,"error":"讀不到 robots.txt，今天先不抓","stale":true,"since":"2026-11-18"}
 ],
 "races":[
-{"id":"runplaza:2026-12-26-1njx94l","name":"2026 鄉鎮之美公益馬拉松—臺中后里場","date":"2026-12-26","dateEnd":null,"month":"2026-12","country":"tw","city":"臺中市","region":"central","venue":"臺中市后里區車站東站","type":"road_running","distances":[48.6,44,31.8,22,9.8,4.6],"cats":["48.6K","44K","31.8K","22K","9.8K","4.6K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"https://www.focusline.com.tw/261226IA","urlKind":"register","source":"runplaza","also":[]},
-{"id":"joinnow:152","name":"2026高雄捷運蜜柑站長耶誕公益主題路跑","date":"2026-12-26","dateEnd":null,"month":"2026-12","country":"tw","city":"高雄市","region":"south","venue":"棧貳庫廣場","type":"road_running","distances":[10,4,2],"cats":["10KM挑戰組","2KM健行寵物組","4KM歡樂組"],"regOpen":null,"regClose":"2026-11-08","siteState":"closed","url":"https://www.joinnow.com.tw/run-step1.php?cnt_id=152","urlKind":"register","source":"joinnow","also":[{"source":"runplaza","url":"https://www.joinnow.com.tw/2026Mikanrun#b9-1","urlKind":"register"}]},
-{"id":"mspo:67614","name":"第12回日産スタジアム 5時間耐久リレーマラソン","date":"2026-12-26","dateEnd":null,"month":"2026-12","country":"jp","city":"神奈川県","region":"kanto","venue":"","type":"road_running","distances":[],"cats":[],"regOpen":"2026-07-17","regClose":"2026-11-30","siteState":"open","url":"https://www.mspo.jp/events/67614","urlKind":"register","source":"mspo","also":[]},
 {"id":"runplaza:2026-12-27-zaufac","name":"2026 扶輪盃為愛發聲公益路跑賽","date":"2026-12-27","dateEnd":null,"month":"2026-12","country":"tw","city":"高雄市","region":"south","venue":"高雄市三民區丸鐵運動","type":"road_running","distances":[21,10,3],"cats":["21K","10K","3K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"https://bao-ming.com/eb/content/7078#33324","urlKind":"register","source":"runplaza","also":[]},
 {"id":"runplaza:2026-12-27-1vgewh0","name":"2026 第三屆新營太子宮三太子哪吒「奔向健康」半程馬拉松","date":"2026-12-27","dateEnd":null,"month":"2026-12","country":"tw","city":"臺南市","region":"south","venue":"臺南市新營區太子宮","type":"road_running","distances":[21.5,11.5,6],"cats":["21.5K","11.5K","6K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"https://lohasnet.tw/TaizikunRun2026/","urlKind":"register","source":"runplaza","also":[]},
 {"id":"runplaza:2026-12-27-abqlrx","name":"2026 環跑台北67K認證活動 (2026強勢回歸)","date":"2026-12-27","dateEnd":null,"month":"2026-12","country":"tw","city":"臺北市","region":"north","venue":"臺北市南港展覽館捷運站前廣場","type":"road_running","distances":[67],"cats":["67K"],"regOpen":null,"regClose":null,"siteState":"closed","url":"https://www.beclass.com/rid=305282e6aa2ab2bf1ab1","urlKind":"register","source":"runplaza","also":[]},
